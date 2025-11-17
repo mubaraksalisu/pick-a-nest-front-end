@@ -7,19 +7,13 @@ type Props = {
 
 function Button({ ButtonIcon, children, ...otherProps }: Props) {
   return (
-    <div className="relative flex items-center my-5">
-      <span className="absolute text-gray-50 text-xl left-40">
-        {ButtonIcon && ButtonIcon}
-      </span>
-      <button
-        {...otherProps}
-        className={`${otherProps.className} ${
-          ButtonIcon && "pl-15"
-        } w-full bg-blue-500 text-gray-50 p-3.5 border-none rounded-md hover:bg-blue-600 hover:cursor-pointer`}
-      >
-        {children}
-      </button>
-    </div>
+    <button
+      {...otherProps}
+      className={`${otherProps.className} flex items-center justify-center gap-2 my-5 bg-primary text-gray-50 p-3.5 border-none rounded-2xl hover:bg-primary-dark hover:cursor-pointer hover:shadow-lg`}
+    >
+      {ButtonIcon && <span className="text-gray-50 text-xl">{ButtonIcon}</span>}
+      {children}
+    </button>
   );
 }
 

@@ -1,19 +1,31 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-50: #def1ff;
-  --color-brand-100: #afd2ff;
-  --color-brand-200: #7db4ff;
-  --color-brand-300: #4b96ff;
-  --color-brand-400: #1a77ff;
-  --color-brand-500: #005ee6;
-  --color-brand-600: #0049b4;
-  --color-brand-700: #003482;
-  --color-brand-800: #001f51;
-  --color-brand-900: #000a21;
-  --color-brand-950: #00081a;
+  --color-primary: #12b2b3;
+  --color-primary-dark: #007f80;
+
+  --color-brand-50: #daffff;
+  --color-brand-100: #afffff;
+  --color-brand-200: #80ffff;
+  --color-brand-300: #52ffff;
+  --color-brand-400: #31fefe;
+  --color-brand-500: #24e4e5;
+  --color-brand-600: #12b2b3;
+  --color-brand-700: #007f80;
+  --color-brand-800: #004c4e;
+  --color-brand-900: #001b1c;
+  --color-brand-950: #00191a;
+
+  --font-sans: InterVariable, sans-serif;
 }
 
+@plugin "tailwind-scrollbar";
+@plugin "@tailwindcss/forms";
+
 .authContainer {
-  @apply border-gray-300 p-10 border-2 rounded-lg max-w-120 mx-auto my-15 flex flex-col items-center;
+  @apply md:border-2 md:shadow-2xl border-none px-7 md:py-10 rounded-lg max-w-120 mx-auto my-5 md:my-15 flex flex-col items-center;
+}
+
+.transition-height {
+  transition: max-height 500ms ease-in-out;
 }
